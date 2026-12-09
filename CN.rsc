@@ -975,7 +975,7 @@ add list=List_ALL_China address=103.78.126.0/23 comment=CN_list
 add list=List_ALL_China address=103.78.228.0/22 comment=CN_list
 add list=List_ALL_China address=103.79.24.0/22 comment=CN_list
 add list=List_ALL_China address=103.79.200.0/22 comment=CN_list
-add list=List_ALL_China address=103.79.228.0/23 comment=CN_list
+add list=List_ALL_China address=103.79.229.0/24 comment=CN_list
 add list=List_ALL_China address=103.81.4.0/22 comment=CN_list
 add list=List_ALL_China address=103.81.72.0/22 comment=CN_list
 add list=List_ALL_China address=103.81.120.0/22 comment=CN_list
@@ -2471,8 +2471,7 @@ add list=List_ALL_China address=125.208.32.0/22 comment=CN_list
 add list=List_ALL_China address=125.208.36.0/23 comment=CN_list
 add list=List_ALL_China address=125.208.40.0/24 comment=CN_list
 add list=List_ALL_China address=125.208.42.0/24 comment=CN_list
-add list=List_ALL_China address=125.208.45.0/24 comment=CN_list
-add list=List_ALL_China address=125.208.46.0/23 comment=CN_list
+add list=List_ALL_China address=125.208.46.0/24 comment=CN_list
 add list=List_ALL_China address=125.210.0.0/15 comment=CN_list
 add list=List_ALL_China address=125.213.32.0/20 comment=CN_list
 add list=List_ALL_China address=125.214.96.0/19 comment=CN_list
