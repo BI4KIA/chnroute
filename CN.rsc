@@ -763,6 +763,7 @@ add list=List_ALL_China address=101.254.32.0/19 comment=CN_list
 add list=List_ALL_China address=101.254.64.0/18 comment=CN_list
 add list=List_ALL_China address=101.254.128.0/17 comment=CN_list
 add list=List_ALL_China address=102.141.200.0/24 comment=CN_list
+add list=List_ALL_China address=102.220.89.0/24 comment=CN_list
 add list=List_ALL_China address=102.220.90.0/24 comment=CN_list
 add list=List_ALL_China address=103.1.8.0/22 comment=CN_list
 add list=List_ALL_China address=103.1.20.0/22 comment=CN_list
